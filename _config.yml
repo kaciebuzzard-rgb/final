@@ -1,5 +1,5 @@
-title: "Kacie Wielgus (Buzzard)"
-description: "Speaker, writer, and strategist turning lived experience into systems change."
+title: "Kacie Wielgus"
+description: "Speaker, author and disability advocate connecting lived experience, caregiver well-being and systems change."
 url: "https://kacies.life"
 baseurl: ""
 
@@ -24,13 +24,13 @@ defaults:
       layout: default
 
 author:
-  name: "Kacie Wielgus (Buzzard)"
+  name: "Kacie Wielgus"
 
 twitter:
   card: summary_large_image
 
 social:
-  name: "Kacie Wielgus (Buzzard)"
+  name: "Kacie Wielgus"
   links:
     - "https://medium.com/@kwbuzzard"
 
