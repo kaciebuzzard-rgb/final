@@ -36,3 +36,6 @@ social:
 
 lang: en-US
 timezone: America/New_York
+
+exclude:
+  - netlify.toml
