@@ -1,0 +1,17 @@
+/* Interior pages keep the editorial identity established on the homepage. */
+.interior-main{background:var(--bg);color:var(--ink);min-height:65vh}
+.interior-main .wrap{width:min(87.8%, 1120px);margin-inline:auto}
+.interior-main .memoir-page{padding:clamp(52px,8vw,112px) 0;background:#f5f0e8;border-bottom:1px solid var(--line)}
+.memoir-page .memoir-kicker{color:#68516a;margin-bottom:19px}
+.memoir-page h1{font-family:var(--serif);font-size:clamp(42px,6vw,82px);line-height:1.03;font-weight:400;letter-spacing:-.035em;color:var(--accent);max-width:850px;margin:0 0 26px}
+.memoir-page p:not(.memoir-kicker){font-size:clamp(16px,1.5vw,19px);line-height:1.8;max-width:850px;margin:0 0 18px}
+.memoir-page .memoir-intro{font-weight:600}
+.memoir-page .back-home{margin-top:10px}
+.memoir-excerpts{padding:clamp(42px,6vw,82px) 0;background:#eee3d6}
+.memoir-excerpts h2{font-family:var(--serif);font-size:clamp(29px,3.5vw,46px);font-weight:400;color:var(--accent);margin-bottom:25px;letter-spacing:-.025em}
+.memoir-excerpts .excerpt{padding:30px 0;border-top:1px solid #c9b9a8;display:grid;grid-template-columns:minmax(220px,.8fr) minmax(0,1.5fr);gap:8px 36px;align-items:start}
+.memoir-excerpts .excerpt:last-of-type{border-bottom:1px solid #c9b9a8}
+.memoir-excerpts .excerpt h3{grid-column:1;grid-row:1 / span 3;font-family:var(--serif);font-size:clamp(24px,2.6vw,33px);line-height:1.2;font-weight:400;color:var(--accent);margin-bottom:2px;letter-spacing:-.02em}
+.memoir-excerpts .excerpt p{grid-column:2;font-size:clamp(16px,1.4vw,18px);line-height:1.72;max-width:690px}
+.memoir-excerpts .back-home{margin-top:30px}
+@media(max-width:650px){.interior-main .wrap{width:88%}.memoir-excerpts .excerpt{display:block;padding:24px 0}.memoir-excerpts .excerpt h3{margin:0 0 12px}.memoir-excerpts .excerpt p + p{margin-top:8px}}

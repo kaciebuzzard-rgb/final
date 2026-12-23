@@ -2,12 +2,14 @@
 layout: default
 title: The Waiting Rooms of My Life
 permalink: /memoir/
+description: A memoir in progress exploring caregiving, medical systems and the invisible labor families carry.
 ---
 
 <section class="memoir-page">
 
   <div class="wrap">
 
+    <p class="eyebrow memoir-kicker">Memoir in progress</p>
     <h1>The Waiting Rooms of My Life</h1>
 
     <p class="memoir-intro">
@@ -22,6 +24,7 @@ permalink: /memoir/
       required to keep moving forward.
     </p>
 
+    <a class="textlink back-home" href="/#books">Return to books &amp; writing</a>
   </div>
 
 </section>
