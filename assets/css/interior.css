@@ -15,3 +15,32 @@
 .memoir-excerpts .excerpt p{grid-column:2;font-size:clamp(16px,1.4vw,18px);line-height:1.72;max-width:690px}
 .memoir-excerpts .back-home{margin-top:30px}
 @media(max-width:650px){.interior-main .wrap{width:88%}.memoir-excerpts .excerpt{display:block;padding:24px 0}.memoir-excerpts .excerpt h3{margin:0 0 12px}.memoir-excerpts .excerpt p + p{margin-top:8px}}
+
+/* The Human Side of Systems */
+.blog-index{padding-bottom:clamp(48px,7vw,100px)}
+.blog-intro{padding:clamp(42px,7vw,96px) 0 clamp(28px,4vw,52px);border-bottom:1px solid var(--line)}
+.blog-intro .eyebrow{font-size:13px;color:#68516a}
+.blog-intro h1{font:400 clamp(42px,7vw,82px)/1.05 var(--serif);letter-spacing:-.035em;color:var(--accent);max-width:900px;margin:16px 0 22px}
+.blog-intro p:not(.eyebrow){max-width:720px;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--muted)}
+.blog-collection{padding-top:36px}
+.blog-collection h2{font:400 clamp(26px,3.3vw,40px)/1.2 var(--serif);color:var(--accent);margin-bottom:19px}
+.blog-filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:22px}
+.blog-filters button{background:transparent;border:1px solid #b6a9b3;color:var(--accent);font:600 14px/1.4 var(--sans);padding:11px 15px;cursor:pointer;border-radius:4px;min-height:44px}
+.blog-filters button:hover{background:#e8ded7}
+.blog-filters button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.blog-status{font-size:14px;line-height:1.5;color:var(--muted);margin-bottom:18px}
+.blog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:stretch}
+.blog-card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:#f9f5ee}
+.blog-card-image{display:block;overflow:hidden;background:#e9ddd0}
+.blog-card-image img{width:100%;height:clamp(200px,25vw,325px);object-fit:cover;object-position:center 40%}
+.blog-card-body{padding:clamp(20px,3vw,32px);flex:1;display:flex;flex-direction:column;align-items:flex-start;gap:13px}
+.blog-card-body .eyebrow{font-size:12px;color:#68516a;letter-spacing:1.2px}
+.blog-card h3{font:400 clamp(24px,3vw,34px)/1.22 var(--serif);color:var(--accent);letter-spacing:-.015em;overflow-wrap:break-word}
+.blog-card h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.blog-card-body p:not(.eyebrow){font-size:16px;line-height:1.65;color:var(--muted)}
+.blog-card-body .textlink{margin-top:auto;padding-top:7px}
+.blog-related{margin-top:48px;padding:30px 0 0;border-top:1px solid var(--line)}
+.blog-related h2{font:400 clamp(26px,3vw,38px)/1.2 var(--serif);color:var(--accent);margin-bottom:12px}
+.blog-related p{font-size:17px;line-height:1.6;margin-bottom:15px;max-width:740px}
+.article-back{margin-top:32px!important;padding-top:22px;border-top:1px solid var(--line)}
+@media(max-width:670px){.blog-grid{grid-template-columns:1fr;gap:20px}.blog-card-image img{height:clamp(210px,57vw,320px)}.blog-filters{gap:8px}.blog-filters button{font-size:13px;padding:9px 12px}}
