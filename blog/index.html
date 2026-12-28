@@ -1,0 +1,80 @@
+---
+layout: default
+title: "The Human Side of Systems | Blog & Insights"
+description: "Personal stories and research-informed reflections by Kacie Wielgus on caregiver mental health, disability and belonging, systems and advocacy, and learning and becoming."
+permalink: /blog/
+---
+<div class="blog-index">
+  <header class="blog-intro">
+    <div class="wrap">
+      <p class="eyebrow">Blog &amp; insights</p>
+      <h1>The Human Side of Systems.</h1>
+      <p>Personal stories and research-informed reflections on caregiving, disability, belonging and the systems that shape our lives.</p>
+    </div>
+  </header>
+  <section class="wrap blog-collection" aria-labelledby="articles-heading">
+    <h2 id="articles-heading">Explore the articles</h2>
+    <div class="blog-filters" role="group" aria-label="Filter articles by topic" hidden>
+      <button type="button" data-filter="all" aria-pressed="true">All articles</button>
+      <button type="button" data-filter="caregiving" aria-pressed="false">Caregiving &amp; Mental Health</button>
+      <button type="button" data-filter="disability" aria-pressed="false">Disability &amp; Belonging</button>
+      <button type="button" data-filter="systems" aria-pressed="false">Systems &amp; Advocacy</button>
+      <button type="button" data-filter="learning" aria-pressed="false">Learning &amp; Becoming</button>
+    </div>
+    <p class="blog-status" role="status" aria-live="polite" hidden></p>
+    <div class="blog-grid">
+      {% assign articles = site.pages | where: "blog_post", true | sort: "blog_order" | reverse %}
+      {% for article in articles %}
+      <article class="blog-card" data-topics="{{ article.blog_topics | join: ' ' | escape }}">
+        {% if article.blog_image %}
+        <a class="blog-card-image" href="{{ article.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          <img src="{{ article.blog_image | relative_url }}" alt="" loading="lazy">
+        </a>
+        {% elsif article.blog_image_include == "blog-jcu.b64" %}
+        <a class="blog-card-image" href="{{ article.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          <img src="data:image/jpeg;base64,{% include blog-jcu.b64 %}" alt="" loading="lazy">
+        </a>
+        {% endif %}
+        <div class="blog-card-body">
+          <p class="eyebrow">{{ article.blog_category | escape }}</p>
+          <h3><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a></h3>
+          <p>{{ article.description | escape }}</p>
+          <a class="textlink" href="{{ article.url | relative_url }}" aria-label="Read: {{ article.title | escape }}">Read the article</a>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  <aside class="wrap blog-related">
+    <h2>The Waiting Rooms of My Life</h2>
+    <p>Explore the memoir in progress: reflections on medical spaces, invisible labor and what it means to be the person who stays.</p>
+    <a class="textlink" href="/memoir/">Explore the memoir</a>
+  </aside>
+</div>
+<script>
+(function () {
+  var filters = document.querySelector('.blog-filters');
+  if (!filters) return;
+  var cards = Array.from(document.querySelectorAll('.blog-card'));
+  var status = document.querySelector('.blog-status');
+  var buttons = Array.from(filters.querySelectorAll('button'));
+  function applyFilter(topic) {
+    var count = 0;
+    cards.forEach(function (card) {
+      var show = topic === 'all' || card.dataset.topics.split(/\s+/).includes(topic);
+      card.hidden = !show;
+      if (show) count++;
+    });
+    buttons.forEach(function (button) {
+      button.setAttribute('aria-pressed', String(button.dataset.filter === topic));
+    });
+    status.textContent = count ? count + (count === 1 ? ' article' : ' articles') : 'No articles in this category yet.';
+  }
+  filters.hidden = false;
+  status.hidden = false;
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () { applyFilter(button.dataset.filter); });
+  });
+  applyFilter('all');
+}());
+</script>
