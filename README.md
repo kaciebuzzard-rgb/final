@@ -49,4 +49,4 @@ No JavaScript frameworks are used — the site is intentionally lightweight for 
 
 ### Publishing a blog article
 
-Create a page in `blog/` with layout `default` and a stable permalink. Set `blog_post: true`, `blog_order` (a larger number places a newer article first), `title`, `description`, `blog_category` (display label), `blog_topics` (one or more of `caregiving`, `disability`, `systems`, `learning`), and optionally `blog_image` (path to an existing article image). The blog landing page and homepage automatically list matching articles. Use `/blog/` for the article's return link.
+Create a page in `blog/` with layout `default`, a title, description and a stable permalink. Add its entry to the top of `_data/blog.yml` with `title`, `description`, `url` (matching the article permalink), `blog_category` (display label), `blog_topics` (one or more of `caregiving`, `disability`, `systems`, `learning`), and optionally `blog_image` (path to an existing article image). The blog landing page and homepage use this index, so the newest articles appear first. Use `/blog/` for the article's return link.

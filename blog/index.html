@@ -23,7 +23,7 @@ permalink: /blog/
     </div>
     <p class="blog-status" role="status" aria-live="polite" hidden></p>
     <div class="blog-grid">
-      {% assign articles = site.pages | where: "blog_post", true | sort: "blog_order" | reverse %}
+      {% assign articles = site.data.blog %}
       {% for article in articles %}
       <article class="blog-card" data-topics="{{ article.blog_topics | join: ' ' | escape }}">
         {% if article.blog_image %}

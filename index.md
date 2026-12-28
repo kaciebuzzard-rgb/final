@@ -29,7 +29,7 @@ description: Kacie Wielgus connects lived experience, storytelling and systems t
 <section class="section home-blog" id="blog" aria-labelledby="home-blog-title">
 <div class="section-header"><p class="eyebrow">Blog &amp; insights</p><h2 id="home-blog-title">The Human Side of Systems.</h2><p>Personal stories and research-informed reflections on caregiving, disability, belonging and the systems that shape our lives.</p><p class="writing-link"><a class="textlink" href="/blog/">Explore the blog</a></p></div>
 <div class="home-blog-grid">
-{% assign articles = site.pages | where: "blog_post", true | sort: "blog_order" | reverse %}
+{% assign articles = site.data.blog %}
 {% for article in articles limit: 2 %}
 <article class="home-blog-card"><a href="{{ article.url | relative_url }}"><p class="eyebrow">{{ article.blog_category | escape }}</p><h3>{{ article.title | escape }}</h3><p>{{ article.description | escape }}</p><span class="textlink">Read the article</span></a></article>
 {% endfor %}
