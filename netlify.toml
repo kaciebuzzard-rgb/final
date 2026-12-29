@@ -1,5 +1,11 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
+# Point Bundler at Netlify's gem cache explicitly, and install anything missing,
+# so the build does not depend on a generated .bundle/config being present.
+[build]
+  command = "export BUNDLE_PATH=/opt/build/cache/bundle && (bundle check || bundle install) && bundle exec jekyll build"
+  publish = "_site"
+
 # Track visits from the January 2027 Rutgers presentation.
 [[redirects]]
   from = "/rutgers"
