@@ -3,6 +3,8 @@ layout: default
 title: The Waiting Rooms of My Life
 permalink: /memoir/
 description: A memoir in progress exploring caregiving, medical systems and the invisible labor families carry.
+share_image: /assets/img/share/waiting-rooms.jpg
+share_image_alt: "Empty chairs in a hospital corridor"
 ---
 
 <section class="memoir-page">
