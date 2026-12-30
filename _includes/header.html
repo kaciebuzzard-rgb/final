@@ -3,7 +3,7 @@
   <nav aria-label="Main navigation">
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu</button>
     <div class="nav-links" id="nav-links">
-      <a href="{{ '/#speaking' | relative_url }}">Speaking</a>
+      <a href="{{ '/speaking/' | relative_url }}"{% if page.url == '/speaking/' %} aria-current="page"{% endif %}>Speaking</a>
       <a href="{{ '/#about' | relative_url }}">About</a>
       <a href="{{ '/#families' | relative_url }}">For families</a>
       <a href="{{ '/#books' | relative_url }}">Books &amp; writing</a>
