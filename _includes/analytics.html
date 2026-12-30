@@ -1,11 +1,59 @@
 <!-- Google Analytics 4: existing kacies.life measurement ID -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MSRQG1KLCQ"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  // Only the live site reports to Analytics, so previews don't count as visits.
+  if (/^(www\.)?kacies\.life$/.test(location.hostname)) {
+    var gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-MSRQG1KLCQ';
+    document.head.appendChild(gaScript);
+  }
   gtag('js', new Date());
   gtag('config', 'G-MSRQG1KLCQ', {
     allow_google_signals: false,
     allow_ad_personalization_signals: false
   });
+
+  // Page views, scrolling, outbound clicks and video come from GA4 enhanced measurement.
+  // These events add the actions it can't name. No email addresses or messages are sent.
+  (function () {
+    var emailEvents = {
+      'Speaking inquiry': 'speaking_inquiry_click',
+      'Speaker information request': 'speaker_info_click',
+      'Interest in family advocacy resources': 'family_interest_click'
+    };
+    var socialNetworks = {
+      'www.facebook.com': 'Facebook',
+      'www.instagram.com': 'Instagram',
+      'www.linkedin.com': 'LinkedIn'
+    };
+    function placeOf(link) {
+      if (link.closest('.site-head')) return 'header';
+      if (link.closest('footer')) return 'footer';
+      var section = link.closest('section[id]');
+      return section ? section.id : 'page';
+    }
+    function handleClick(event) {
+      if (event.type === 'auxclick' && event.button !== 1) return;
+      var link = event.target.closest && event.target.closest('a[href]');
+      if (!link) return;
+      var details = { button_location: placeOf(link) };
+      if (link.protocol === 'mailto:') {
+        var subject = new URLSearchParams(link.search).get('subject');
+        gtag('event', emailEvents[subject] || 'general_email_click', details);
+      } else if (link.matches('.book')) {
+        details.item_clicked = link.querySelector('strong').textContent;
+        gtag('event', 'book_click', details);
+      } else if (link.matches('.writing-card')) {
+        details.item_clicked = link.querySelector('strong').textContent;
+        gtag('event', 'excerpt_click', details);
+      } else if (socialNetworks[link.hostname]) {
+        details.item_clicked = socialNetworks[link.hostname];
+        gtag('event', 'social_click', details);
+      }
+    }
+    document.addEventListener('click', handleClick);
+    document.addEventListener('auxclick', handleClick);
+  })();
 </script>
