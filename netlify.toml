@@ -9,5 +9,5 @@
 # Track visits from the January 2027 Rutgers presentation.
 [[redirects]]
   from = "/rutgers"
-  to = "/?utm_source=rutgers&utm_medium=qr&utm_campaign=nj_mental_health_summit_2027"
+  to = "/speaking/?utm_source=rutgers&utm_medium=qr&utm_campaign=nj_mental_health_summit_2027"
   status = 302
