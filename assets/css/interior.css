@@ -46,3 +46,15 @@
 @media(max-width:670px){.blog-grid{grid-template-columns:1fr;gap:20px}.blog-card-image img{height:clamp(210px,57vw,320px)}.blog-filters{gap:8px}.blog-filters button{font-size:13px;padding:9px 12px}}
 .memoir-excerpts .excerpt{scroll-margin-top:16px}
 .memoir-excerpts .excerpt:target h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+
+/* Speaking invitation at the end of an article */
+.interior-main .article-invite{margin-top:48px;padding:clamp(24px,4vw,40px);background:#eee3d6;border-radius:8px}
+.interior-main .article-invite h2{margin:0 0 14px;text-wrap:balance}
+.interior-main .article-invite p{font-size:clamp(17px,1.5vw,18px);line-height:1.65;margin:0 0 14px}
+.article-invite-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.article-invite-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border:1px solid var(--accent);border-radius:4px;font:600 16px/1.3 var(--sans);text-align:center}
+.article-invite-actions .invite-primary{background:var(--accent);color:#fff}
+.article-invite-actions .invite-secondary{color:var(--accent)}
+.article-invite-actions a:hover{text-decoration:underline;text-underline-offset:4px}
+.article-invite + .article-back{border-top:0;padding-top:0}
+@media(max-width:480px){.article-invite-actions a{width:100%}}
