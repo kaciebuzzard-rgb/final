@@ -10,11 +10,11 @@
   url: /blog/a-chance-to-dance/
   blog_category: Disability & Belonging
   blog_topics: [disability]
-  blog_image: /assets/img/dance/caroline-theater.jpeg
+  blog_image: /assets/img/dance/caroline-theater.webp
 - title: "Returning to Graduate School While Raising Three Children With Disabilities"
   description: "Kacie Wielgus reflects on returning to graduate school, advocating for academic accommodations, and finding purpose beyond caregiving."
   url: /blog/graduate-school-and-caregiving/
   blog_category: Caregiving & Mental Health
   blog_topics: [caregiving, systems, learning]
-  blog_image_include: blog-jcu.b64
+  blog_image: /assets/img/graduate-school/kacie-first-day-graduate-school-john-carroll.jpg
   blog_image_position: "center 20%"
