@@ -27,7 +27,7 @@ description: Kacie Wielgus connects lived experience, storytelling and systems t
 <div class="home-blog-grid">
 {% assign articles = site.data.blog %}
 {% for article in articles limit: 2 %}
-<article class="home-blog-card"><a href="{{ article.url | relative_url }}"><p class="eyebrow">{{ article.blog_category | escape }}</p><h3>{{ article.title | escape }}</h3><p>{{ article.description | escape }}</p><span class="textlink">Read the article</span></a></article>
+<article class="home-blog-card"><a href="{{ article.url | relative_url }}">{% if article.blog_image %}<span class="home-blog-image"><img src="{{ article.blog_image | relative_url }}" alt="" loading="lazy"></span>{% elsif article.blog_image_include == "blog-jcu.b64" %}<span class="home-blog-image"><img src="data:image/jpeg;base64,{% include blog-jcu.b64 %}" alt="" loading="lazy"></span>{% endif %}<span class="home-blog-body"><p class="eyebrow">{{ article.blog_category | escape }}</p><h3>{{ article.title | escape }}</h3><p>{{ article.description | escape }}</p><span class="textlink">Read the article</span></span></a></article>
 {% endfor %}
 </div>
 </section>
