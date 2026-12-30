@@ -32,7 +32,7 @@ permalink: /blog/
         </a>
         {% elsif article.blog_image_include == "blog-jcu.b64" %}
         <a class="blog-card-image" href="{{ article.url | relative_url }}" tabindex="-1" aria-hidden="true">
-          <img src="data:image/jpeg;base64,{% include blog-jcu.b64 %}" alt="" loading="lazy">
+          <img src="data:image/jpeg;base64,{% include blog-jcu.b64 %}" alt="" loading="lazy"{% if article.blog_image_position %} style="object-position:{{ article.blog_image_position }}"{% endif %}>
         </a>
         {% endif %}
         <div class="blog-card-body">
