@@ -51,3 +51,4 @@ body{background:#f5f0e8}
 .writing-image{overflow:hidden;margin:-24px -20px 6px;background:#e9ddd0}
 .writing-image img{display:block;width:100%;height:clamp(180px,17vw,230px);object-fit:cover;object-position:center}
 @media(max-width:760px){.writing-image{margin:-22px -22px 6px}.writing-image img{height:clamp(190px,52vw,300px)}}
+@media(max-width:650px){.home-blog-image img{height:clamp(190px,52vw,300px)}}

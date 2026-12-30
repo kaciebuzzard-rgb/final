@@ -28,7 +28,7 @@ permalink: /blog/
       <article class="blog-card" data-topics="{{ article.blog_topics | join: ' ' | escape }}">
         {% if article.blog_image %}
         <a class="blog-card-image" href="{{ article.url | relative_url }}" tabindex="-1" aria-hidden="true">
-          <img src="{{ article.blog_image | relative_url }}" alt="" loading="lazy">
+          <img src="{{ article.blog_image | relative_url }}" alt="" loading="lazy"{% if article.blog_image_position %} style="object-position:{{ article.blog_image_position }}"{% endif %}>
         </a>
         {% elsif article.blog_image_include == "blog-jcu.b64" %}
         <a class="blog-card-image" href="{{ article.url | relative_url }}" tabindex="-1" aria-hidden="true">
