@@ -1,6 +1,6 @@
 /* Interior pages keep the editorial identity established on the homepage. */
 .interior-main{background:var(--bg);color:var(--ink);min-height:65vh}
-.interior-main .wrap{width:min(87.8%, 1120px);margin-inline:auto}
+.interior-main .wrap{width:min(87.8%, 1320px);margin-inline:auto}
 .interior-main .memoir-page{padding:clamp(52px,8vw,112px) 0;background:#f5f0e8;border-bottom:1px solid var(--line)}
 .memoir-page .memoir-kicker{color:#68516a;margin-bottom:19px}
 .memoir-page h1{font-family:var(--serif);font-size:clamp(42px,6vw,82px);line-height:1.03;font-weight:400;letter-spacing:-.035em;color:var(--accent);max-width:850px;margin:0 0 26px}
@@ -14,7 +14,7 @@
 .memoir-excerpts .excerpt h3{grid-column:1;grid-row:1 / span 3;font-family:var(--serif);font-size:clamp(24px,2.6vw,33px);line-height:1.2;font-weight:400;color:var(--accent);margin-bottom:2px;letter-spacing:-.02em}
 .memoir-excerpts .excerpt p{grid-column:2;font-size:clamp(16px,1.4vw,18px);line-height:1.72;max-width:690px}
 .memoir-excerpts .back-home{margin-top:30px}
-@media(max-width:650px){.interior-main .wrap{width:88%}.memoir-excerpts .excerpt{display:block;padding:24px 0}.memoir-excerpts .excerpt h3{margin:0 0 12px}.memoir-excerpts .excerpt p + p{margin-top:8px}}
+@media(max-width:650px){.memoir-excerpts .excerpt{display:block;padding:24px 0}.memoir-excerpts .excerpt h3{margin:0 0 12px}.memoir-excerpts .excerpt p + p{margin-top:8px}}
 
 /* The Human Side of Systems */
 .blog-index{padding-bottom:clamp(48px,7vw,100px)}
@@ -44,3 +44,5 @@
 .blog-related p{font-size:17px;line-height:1.6;margin-bottom:15px;max-width:740px}
 .article-back{margin-top:32px!important;padding-top:22px;border-top:1px solid var(--line)}
 @media(max-width:670px){.blog-grid{grid-template-columns:1fr;gap:20px}.blog-card-image img{height:clamp(210px,57vw,320px)}.blog-filters{gap:8px}.blog-filters button{font-size:13px;padding:9px 12px}}
+.memoir-excerpts .excerpt{scroll-margin-top:16px}
+.memoir-excerpts .excerpt:target h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}

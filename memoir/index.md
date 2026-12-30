@@ -37,7 +37,7 @@ share_image_alt: "Empty chairs in a hospital corridor"
 
     <h2>Selected Excerpts</h2>
 
-    <article class="excerpt">
+    <article class="excerpt" id="the-chair">
       <h3>The Chair</h3>
       <p>There is a chair in every hospital room.</p>
       <p>
@@ -50,7 +50,7 @@ share_image_alt: "Empty chairs in a hospital corridor"
       </p>
     </article>
 
-    <article class="excerpt">
+    <article class="excerpt" id="the-hospital-hallway">
       <h3>The Hospital Hallway Where Time Collapses</h3>
       <p>Hospital hallways distort time.</p>
       <p>
@@ -59,7 +59,7 @@ share_image_alt: "Empty chairs in a hospital corridor"
       </p>
     </article>
 
-    <article class="excerpt">
+    <article class="excerpt" id="the-invisible-tax">
       <h3>The Invisible Tax of Invisible Labor</h3>
       <p>Caregiving carries a tax no one talks about.</p>
       <p>

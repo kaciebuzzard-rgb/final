@@ -17,17 +17,7 @@
 <body>
 <div class="site editorial">
 <a class="skip" href="#main-content">Skip to main content</a>
-<header class="site-head">
-  <a class="brand" href="{{ '/' | relative_url }}">Kacie Wielgus<span>Speaker · Author · Advocate</span></a>
-  <nav aria-label="Main navigation">
-    <a href="{{ '/#speaking' | relative_url }}">Speaking</a>
-    <a href="{{ '/#about' | relative_url }}">About</a>
-    <a href="{{ '/#families' | relative_url }}">For families</a>
-    <a href="{{ '/#books' | relative_url }}">Books &amp; writing</a>
-    <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="{% if page.url == '/blog/' %}page{% else %}true{% endif %}"{% endif %}>Blog</a>
-    <a class="nav-cta" href="mailto:kacie.buzzard@gmail.com?subject=Speaking%20inquiry">Book Kacie</a>
-  </nav>
-</header>
+{% include header.html %}
 <main class="interior-main" id="main-content">
 {{ content }}
 </main>
