@@ -1,0 +1,43 @@
+<header class="site-head">
+  <a class="brand" href="{{ '/' | relative_url }}">Kacie Wielgus<span>Speaker · Author · Advocate</span></a>
+  <nav aria-label="Main navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu</button>
+    <div class="nav-links" id="nav-links">
+      <a href="{{ '/#speaking' | relative_url }}">Speaking</a>
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/#families' | relative_url }}">For families</a>
+      <a href="{{ '/#books' | relative_url }}">Books &amp; writing</a>
+      <a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="{% if page.url == '/blog/' %}page{% else %}true{% endif %}"{% endif %}>Blog</a>
+    </div>
+    <a class="nav-cta" href="mailto:kacie.buzzard@gmail.com?subject=Speaking%20inquiry">Book Kacie</a>
+  </nav>
+  <script>
+  (function () {
+    var head = document.querySelector('.site-head');
+    var toggle = head.querySelector('.nav-toggle');
+    var links = head.querySelector('.nav-links');
+    function setOpen(open) {
+      head.classList.toggle('nav-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? 'Close' : 'Menu';
+    }
+    head.classList.add('has-menu');
+    toggle.hidden = false;
+    toggle.addEventListener('click', function () {
+      setOpen(!head.classList.contains('nav-open'));
+    });
+    links.addEventListener('click', function (event) {
+      if (event.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('click', function (event) {
+      if (!head.contains(event.target)) setOpen(false);
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape') return;
+      if (!head.classList.contains('nav-open')) return;
+      setOpen(false);
+      toggle.focus();
+    });
+  })();
+  </script>
+</header>
