@@ -39,7 +39,7 @@ body{background:#f5f0e8}
 .home-blog-card{overflow:hidden}
 .home-blog-card a{display:block;height:100%}
 .home-blog-image{display:block;overflow:hidden;background:#e9ddd0}
-.home-blog-image img{display:block;width:100%;height:clamp(190px,22vw,280px);object-fit:cover;object-position:center 40%}
+.home-blog-image img{display:block;width:100%;height:clamp(190px,22vw,280px);object-fit:cover;object-position:var(--card-position,center 40%)}
 .home-blog-body{display:block;padding:26px}
 .home-blog-card .eyebrow{color:#68516a;font-size:12px;letter-spacing:1.2px}
 .home-blog-card h3{font-family:var(--serif);font-size:clamp(24px,2.7vw,32px);font-weight:400;line-height:1.23;color:var(--accent);margin:12px 0}
@@ -55,6 +55,7 @@ body{background:#f5f0e8}
 .family-panel li .textlink{display:inline;margin-top:0}
 .family-panel li+li{margin-top:14px}
 .memoir-feature{grid-column:1/-1;min-width:0;margin-top:24px;padding-top:40px;border-top:1px solid #cfc1b6}
+.hero h1,.section h2,.memoir-heading h3,.writing-body strong,.home-blog-card h3{text-wrap:balance}
 .memoir-heading{max-width:780px;margin-bottom:28px}
 .memoir-heading h3{font:400 clamp(27px,3vw,36px)/1.2 var(--serif);letter-spacing:-.02em;color:var(--accent);margin-bottom:12px}
 .memoir-heading p{font-size:16px;line-height:1.65}
@@ -67,8 +68,9 @@ body{background:#f5f0e8}
 .writing-body strong{font:400 25px/1.2 var(--serif);color:var(--accent)}
 .writing-body .textlink{margin-top:auto;padding-top:4px}
 .writing-card:hover strong{text-decoration:underline;text-underline-offset:4px}
-.contact-social{margin-top:22px}
-.contact-social a{display:inline-block;padding:10px 0;margin-left:14px;text-decoration:underline;text-underline-offset:3px}
+.contact-social{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}
+.contact .contact-social{font-size:15px}
+.contact-social a{display:inline-block;padding:10px 0;text-decoration:underline;text-underline-offset:3px}
 .contact a:focus-visible,.families>.section-header a:focus-visible,.events a:focus-visible{outline-color:#f5f0e8}
 .nav-links{display:flex;align-items:center;gap:inherit;flex-wrap:wrap}
 .nav-toggle{display:none;font:700 14px/1 var(--sans);color:var(--accent);background:transparent;border:1px solid var(--accent);border-radius:0;padding:0 13px;min-height:44px;cursor:pointer}
@@ -98,10 +100,12 @@ body{background:#f5f0e8}
 .home-blog-grid{gap:14px}
 .home-blog-card a{display:flex;align-items:stretch}
 .home-blog-image{flex:0 0 32%;position:relative}
-.home-blog-image img{position:absolute;inset:0;height:100%}
+.home-blog-image img{position:absolute;inset:0;height:100%;object-position:var(--card-position-phone,var(--card-position,center 40%))}
 .home-blog-body{padding:16px;min-width:0}
 .home-blog-card h3{font-size:20px;margin:8px 0 0}
 .home-blog-card .textlink{margin-top:12px}
 .home-blog-summary{display:none}
 }
-@media(max-width:374px){.has-menu .brand{font-size:22px}.has-menu .brand span{display:none}}
+@media(max-width:479px){.has-menu .brand span{display:none}}
+@media(max-width:399px){.has-menu .brand{font-size:22px}}
+@media(max-width:359px){.site-head.has-menu{gap:8px}.has-menu .brand{font-size:19px}.site-head.has-menu nav{gap:6px}.site-head.has-menu .nav-cta{padding:0 9px;font-size:13px}.has-menu .nav-toggle{padding:0 8px;min-width:58px;font-size:13px}}

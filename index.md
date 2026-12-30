@@ -31,7 +31,7 @@ description: Kacie Wielgus connects lived experience, storytelling and systems t
 <div class="home-blog-grid">
 {% assign articles = site.data.blog %}
 {% for article in articles limit: 2 %}
-<article class="home-blog-card"><a href="{{ article.url | relative_url }}">{% if article.blog_image %}<span class="home-blog-image"><img src="{{ article.blog_image | relative_url }}" alt="" loading="lazy"{% if article.blog_image_position %} style="object-position:{{ article.blog_image_position }}"{% endif %}></span>{% endif %}<span class="home-blog-body"><p class="eyebrow">{{ article.blog_category | escape }}</p><h3>{{ article.title | escape }}</h3><p class="home-blog-summary">{{ article.description | escape }}</p><span class="textlink">Read the article</span></span></a></article>
+<article class="home-blog-card"><a href="{{ article.url | relative_url }}">{% if article.blog_image %}<span class="home-blog-image"><img src="{{ article.blog_image | relative_url }}" alt="" loading="lazy"{% if article.blog_image_position %} style="--card-position:{{ article.blog_image_position }}{% if article.blog_image_position_phone %};--card-position-phone:{{ article.blog_image_position_phone }}{% endif %}"{% endif %}></span>{% endif %}<span class="home-blog-body"><p class="eyebrow">{{ article.blog_category | escape }}</p><h3>{{ article.title | escape }}</h3><p class="home-blog-summary">{{ article.description | escape }}</p><span class="textlink">Read the article</span></span></a></article>
 {% endfor %}
 </div>
 </section>
